@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pedidos ARSW</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+  <h1>Gestión de pedidos</h1>
+  <section>
+    <h2>Crear pedido</h2>
+    <form id="create-form">
+      <label>Cliente <input data-testid="customer-id" required></label>
+      <label>Total <input data-testid="order-total" type="number" min="0" required></label>
+      <button data-testid="create-order">Crear pedido</button>
+    </form>
+    <p data-testid="order-status" role="status"></p>
+    <p data-testid="create-error" class="error" role="alert"></p>
+  </section>
+  <section>
+    <h2>Consultar pedido</h2>
+    <form id="find-form">
+      <label>ID <input data-testid="order-id" required></label>
+      <button data-testid="find-order">Consultar</button>
+    </form>
+    <pre data-testid="order-result"></pre>
+  </section>
+</main><script src="/app.js"></script>
+</body>
+</html>
